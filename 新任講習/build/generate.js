@@ -10,13 +10,22 @@ const L = require('./layouts');
 const { LOGO } = require('./design');
 const DEBRIEFS = require('./debriefs');
 
+// --day3 を付けると Day 3（別講習・7時限）の content/day3 を読む。
+const DAY3 = process.argv.includes('--day3');
 const PERIODS = {};
-for (let i = 1; i <= 15; i++) {
-  const f = path.join(__dirname, 'content', `p${String(i).padStart(2, '0')}.js`);
-  if (fs.existsSync(f)) PERIODS[i] = require(f);
+if (DAY3) {
+  for (let i = 1; i <= 7; i++) {
+    const f = path.join(__dirname, 'content', 'day3', `${String(i).padStart(2, '0')}.js`);
+    if (fs.existsSync(f)) PERIODS[i] = require(f);
+  }
+} else {
+  for (let i = 1; i <= 15; i++) {
+    const f = path.join(__dirname, 'content', `p${String(i).padStart(2, '0')}.js`);
+    if (fs.existsSync(f)) PERIODS[i] = require(f);
+  }
 }
 
-const OUT = path.resolve(__dirname, '..', 'out');
+const OUT = path.resolve(__dirname, '..', DAY3 ? 'out_day3' : 'out');
 fs.mkdirSync(OUT, { recursive: true });
 
 // TTX 出題スライドの直後に、同じ番号の模範解答スライドを差し込む。

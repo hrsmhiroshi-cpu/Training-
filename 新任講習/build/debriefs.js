@@ -374,6 +374,40 @@ const D = {
     split: 'カードの貸し借りを疑うか、機器の不具合を疑うか。どちらでも先に人を探す点は共通である。',
     splitEn: 'Card sharing, or a system fault? Either way, both must land on finding the person first.',
   },
+
+  // ── Day 3（別講習）──────────────────────────────────────────────────────────
+  'CASE D3-6': {
+    titleJa: 'TTX 6-A 模範解答', titleEn: 'TTX 6-A — Model Answers',
+    sources: '消防法第8条、総務省消防庁、東京消防庁',
+    sopLabel: SOP_LABEL, sop: SOP, sopEn: SOP_EN,
+    answers: [
+      { q: '通報するか', key: true, a: 'する。煙が出ている時点で通報する。消えたか確かめてからでは遅い。', aEn: 'Yes. Smoke is enough. Waiting to see whether it goes out is already too late.' },
+      { q: '初期消火を試みるか', a: '炎が見えない段階なので可。電気製品なのでABC粉末を使い、まず電源を断つ。', aEn: 'With no visible flame, yes. It is an appliance: use ABC powder, and kill the power first.' },
+      { q: '5名をどう動かすか', a: '給湯室から離し、階段側へ移す。その場に留めない。人数を数える。', aEn: 'Move them away from the pantry towards the stairs. Do not leave them standing. Count them.' },
+      { q: '日本語が分からない1名', a: '「Fire.」「This way.」を同じ言い方で繰り返す。指で示し、自分が先に動く。', aEn: 'Repeat "Fire." and "This way." the same way. Point, and move that way yourself first.' },
+    ],
+    inject1: { q: 'フロア全体の感知器が作動し始めた', a: '初期消火の段階を超えつつある。消火をやめ、フロアの避難誘導に切り替える。', aEn: 'It is moving past first response. Stop firefighting and switch to evacuating the floor.' },
+    inject2: { q: '「消したからベルを止めて」', a: '止めない。音を止めることは目的ではない。操作権限もSite SOPが定めている。', aEn: 'Do not silence it. Stopping the noise is not the objective, and the authority is set by the SOP.' },
+    split: '上長と連絡が取れないことを、通報を遅らせる理由にするか。不在は権限にならない点を確認させる。',
+    splitEn: 'Do they let the unreachable supervisor delay the call? Make them land on: absence is not authority.',
+  },
+
+  'CASE D3-7': {
+    titleJa: 'TTX 7-A 模範解答', titleEn: 'TTX 7-A — Model Answers',
+    sources: '気象庁、総務省消防庁、東京都帰宅困難者対策条例',
+    sopLabel: SOP_LABEL, sop: SOP, sopEn: SOP_EN,
+    answers: [
+      { q: '閉じ込めと9階の順序', key: true, a: '同時に動かす。閉じ込めは保守業者へ即連絡し声をかけ続け、自分は9階へ向かう。', aEn: 'Both at once. Call the lift contractor and keep talking to them, while you go to the ninth floor.' },
+      { q: '120名を避難させるか', a: '鉄道が止まっている。安全が確認された館内に留めるほうが安全。判断はSite SOPに従う。', aEn: 'The trains are down. A building checked as safe beats the street. Follow the Site SOP.' },
+      { q: '上長不在のとき', a: '緊急連絡体制の次順位者へ上げる。不在を理由に自分で決めない。', aEn: 'Go to the next contact in the emergency chain. Absence is not authority to decide yourself.' },
+      { q: '記録に何を残すか', a: '発生時刻、揺れの体感、9階の状況、閉じ込めの号機・階・人数、連絡先と時刻。', aEn: 'Time, felt intensity, the ninth floor, the car, floors and headcount, whom you called and when.' },
+    ],
+    inject1: { q: '「歩いて帰ります」と出口へ', a: '止める権限はない。危険と館内待機の方針を伝え、出た事実と時刻を記録する。', aEn: 'You cannot detain them. State the risk and the shelter policy, and record that they left, and when.' },
+    inject2: { q: '9階から「焦げくさい」', a: '発報がなくても確認に行く。感知器は万能ではない。通電火災の可能性を上長に伝える。', aEn: 'Go and check even with no activation. Detectors are not infallible. Flag a possible restoration fire.' },
+    split: '閉じ込めの3人と9階の落下物、どちらを優先するか。「自分で救出しない」点は共通であると確認させる。',
+    splitEn: 'The three in the lift, or the ninth floor? Either way: you do not attempt the extraction yourself.',
+  },
+
 };
 
 module.exports = D;
