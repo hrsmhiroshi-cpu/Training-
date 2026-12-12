@@ -7,3 +7,11 @@
 | 時限 | フォルダ | 成果物 |
 |---|---|---|
 | 1 | `01_第1時限_警備員の基礎` | https://claude.ai/artifact/AqtGgt6afHiiStNkhP9y6V |
+| 2 | `02_第2時限_権限と限界` | https://claude.ai/artifact/WECcNmLVby1jwqnWPiWfF2 |
+| 3 | `03_第3時限_コーポレートセキュリティの位置づけ` | https://claude.ai/artifact/C8JygbG2dKYnWwfksG2q6d |
+| 4 | `04_第4時限_情報資産と外部からの接触` | https://claude.ai/artifact/YZnSK51AX6zEwTTzAiMetX |
+| 5 | `05_第5時限_出入管理` | https://claude.ai/artifact/LZUjyn1Cmi391TSEEMWobG |
+| 6 | `06_第6時限_De-escalation` | https://claude.ai/artifact/TRNrJfjjKtKG8BFbtW5N1Q |
+| 7 | `07_第7時限_放置物・私物・不審物` | https://claude.ai/artifact/LthP4qgKg8yPbo3bJdFb8V |
+
+- `build/`：第2〜7時限の原稿スクリプト（`gen.py` が共通の型、`pN.py` が各時限の原稿）。文言を直すときは `pN.py` を編集して再生成する。各 `pN.py` の末尾の出力先と CSS のパスは作業時の一時フォルダなので、使うときは書き換える（CSS は `01_第1時限_警備員の基礎/deck.css` と同じ型＋`.dc .scope-k` の1行）
