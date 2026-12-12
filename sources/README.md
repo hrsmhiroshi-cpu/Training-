@@ -48,6 +48,14 @@
 |---|---|---|
 | 警察庁_令和7年における警備業の概況.pdf（13頁。警察庁生活安全局生活安全企画課） | https://www.npa.go.jp/publications/statistics/safetylife/reiwa7keibigaikyo.pdf | 2026-12-13 第1時限（警備業の現状） |
 
+## 公的資料（`公的資料/`）
+
+| ファイル | URL | 使っている教材 |
+|---|---|---|
+| 厚労省委託_カスタマーハラスメント対策研修_令和7年度.pdf（32頁。令和7年度厚生労働省委託事業） | https://www.no-harassment.mhlw.go.jp/assets/pdf/kensyu_2026/3_custmer_hara.pdf | 2026-12-13 第6時限 De-escalation（対応方針・対応例 10〜12頁） |
+| 厚労省委託_スーパーマーケット業界におけるカスハラ対策_令和6年度.pdf（27頁。令和6年度厚生労働省委託事業） | https://www.no-harassment.mhlw.go.jp/assets/pdf/cusuhara/cusuhara_kensyuu.pdf | 2026-12-13 第6時限（不退去・居座りへの対応例、警備員等と複数名で対応。14頁） |
+| 厚労省_カスハラ対策企業マニュアル令和8年度改訂版_概要_20260910.pdf（関係省庁連携会議 第5回 資料2） | https://www.mhlw.go.jp/content/11200000/001749736.pdf | 参考（マニュアル本体は未取得。労働施策総合推進法の改正により2026-10-01から事業主の措置が義務化） |
+
 ## Webページ（`web/`）— 教材のQRコード・参照先。取得時点のページをHTMLとPDFで保存
 
 | ファイル | URL | 使っている教材 |
