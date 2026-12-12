@@ -25,6 +25,7 @@
 | 民法 | 明治29年法律第89号 | 129AC0000000089 | 2026-06-24 | xml / html |
 | 消防法 | 昭和23年法律第186号 | 323AC1000000186 | 2025-06-01 | xml / html |
 | 消防法施行令 | 昭和36年政令第37号 | 336CO0000000037 | 2025-10-01 | xml / html |
+| 日本国憲法 | 昭和21年憲法 | 321CONSTITUTION | — | xml / html（2026-12-12 追加） |
 
 > 警備業法施行規則 第38条（教育）は、2026-12-12 時点の条文で `新任講習/法定要件_原文確認済.md`（2026-08-16 確認）と照合し、教育事項・時間数（新任20時間以上、現任毎年度10時間）に変更がないことを確認した。
 
@@ -41,6 +42,12 @@
 | 20240308_警備業者の事件事故等に関する報告について.pdf | |
 | 20251209_警備員等の検定の運用について.pdf | |
 
+## 統計（`統計/`）
+
+| ファイル | URL | 使っている教材 |
+|---|---|---|
+| 警察庁_令和7年における警備業の概況.pdf（13頁。警察庁生活安全局生活安全企画課） | https://www.npa.go.jp/publications/statistics/safetylife/reiwa7keibigaikyo.pdf | 2026-12-13 第1時限（警備業の現状） |
+
 ## Webページ（`web/`）— 教材のQRコード・参照先。取得時点のページをHTMLとPDFで保存
 
 | ファイル | URL | 使っている教材 |
@@ -50,8 +57,8 @@
 | 東京消防庁_自衛消防_step-31 | https://www.tfd.metro.tokyo.lg.jp/learning/contents/jiei/chapter/step-31.html | Day 3 第6限（避難誘導） |
 | 気象庁_地震発生時の行動 | https://www.jma.go.jp/jma/kishou/know/jishin/jishin_bosai/index.html | Day 3 第7限 |
 | 総務省消防庁_地震_post17 | https://www.fdma.go.jp/publication/database/jishin2jishin/post17.html | Day 3 第7限 |
-| 警視庁_警備に伴うお願い_security（HTMLのみ。2025-08-20更新） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/security.html | 2026-12-13 第6時限（不審者・不審物の例、110番通報） |
-| 警視庁_partnership2.pdf（パンフレット「テロを未然に防ぐ小さな勇気」） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/antep_mpd.files/partnership2.pdf | 2026-12-13 第6時限（通報時に伝える事項、不審物発見時の三原則。13〜15頁） |
+| 警視庁_警備に伴うお願い_security（HTMLのみ。2025-08-20更新） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/security.html | 2026-12-13 第7時限（不審者・不審物の例、110番通報） |
+| 警視庁_partnership2.pdf（パンフレット「テロを未然に防ぐ小さな勇気」） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/antep_mpd.files/partnership2.pdf | 2026-12-13 第7時限（通報時に伝える事項、不審物発見時の三原則。13〜15頁） |
 
 > 屋内消火栓（https://shobotenken.com/news/2770）は、2026-12-12 時点でサイトがエラー（502）を返し取得できなかった。下の提供資料のPDFを使う。
 
