@@ -35,14 +35,14 @@ d = TestDeck(8, '08 確認テスト（12/13 新任教育）', '17:40–18:00',
 d.section('表紙と、実施の方法')
 d.cover('確認テスト ｜ 1日目のまとめ', 'Review Test | Day 1 Review', '確認テスト', 'Review Test',
  '第1〜7時限の要点を、自分の言葉で答える', 'Answer the Key Points of Periods 1–7 in Your Own Words',
- '17:40–18:00（20分）。用紙は配らない。スライドで1問ずつ出し、口頭で答えてもらう。17:40–17:56 問題と答え（10問、1問あたり約1分30秒）、17:56–17:57 まとめ、17:57–18:00 教育実施簿の記入。')
+ '17:40–18:00（20分）。用紙は配らない。スライドで1問ずつ出し、口頭で答えてもらう。17:41–17:59 問題と答え（10問、1問あたり約1分45秒）、17:59–18:00 まとめ。得点は記録しない。')
 d.rows('p8-how', '実施の方法', 'How This Test Works', [
  ('スライドで1問ずつ出す。考える時間は30秒', 'One question at a time on the screen. You have 30 seconds to think.'),
  ('講師が指名する。口頭で答える。日本語でも英語でもよい', 'The instructor calls on someone. Answer aloud, in Japanese or English.'),
  ('評価するのは、結論よりも根拠（条文や理由）', 'We look at your reasons (the law or the rule), more than your conclusion.'),
  ('答えたあと、次のスライドで答えと根拠を確かめる', 'After each answer, the next slide shows the answer and the reason.'),
 ], '指導教育責任者の決定',
- '0–1分。全員が少なくとも1回は答えるように指名する。答えられなかった受講者には、答えのスライドを一緒に読んでもらう。得点を記録するか、記録するならどの様式に書くかは指導教育責任者が決める（[要確認]）。途中から参加した受講者には、受けた時限の問題を当てる。')
+ '0–1分。全員が少なくとも1回は答えるように指名する。答えられなかった受講者には、答えのスライドを一緒に読んでもらう。得点は記録しない。途中から参加した受講者には、受けた時限の問題を当てる。')
 
 # (時限, 問題, 答え, ソース, ノート)
 ITEMS = [
@@ -107,18 +107,18 @@ ITEMS = [
 ]
 d.section('問題と答え（1問ずつ）')
 for i, (per, q, ans, src, note) in enumerate(ITEMS, 1):
-    t = 1 + (i-1)*1.5
-    d.question(i, per, q, f'{t:g}–{t+0.75:g}分。読み上げて30秒待ち、指名する。')
-    d.answer(i, q, ans, src, f'{t+0.75:g}–{t+1.5:g}分。{note}')
+    m = 41 + round((i-1)*1.8)
+    d.question(i, per, q, f'17:{m:02d}頃。読み上げて30秒待ち、指名する。1問あたり約1分45秒。')
+    d.answer(i, q, ans, src, note)
 
 d.section('1日目のまとめとソース')
 d.summary([
  ('警備員に特別な権限はない。権限の範囲で、威圧せずに動く（第1・2時限）', 'Guards have no special powers. Act within your limits, without intimidating anyone (Periods 1–2).'),
  ('コーポレートセキュリティは専有部の警備。People / Asset / Reputation を守る（第3・4時限）', 'Corporate security protects People, Assets and Reputation in the company’s own space (Periods 3–4).'),
  ('名乗りだけで判断しない。不審物には触らない。記録して報告する（第5〜7時限）', 'Do not decide on someone’s word alone. Do not touch suspicious objects. Record and report (Periods 5–7).'),
-], ('このあと','NEXT'), '教育実施簿の記入（17:57–18:00）。次回はコースの2日目',
- 'Fill in the training record (17:57–18:00). Next: Day 2 of the course.',
- '16–17分。教育実施簿の様式と記入の方法は指導教育責任者の指示による。')
+], ('このあと','NEXT'), '次回は、コースの2日目',
+ 'Next: Day 2 of the course.',
+ '17:59–18:00。')
 d.sources([
  ('警備業法　第2条第1項、第15条', 'Security Business Act'),
  ('警察庁「警備業法等の解釈運用基準について」（2024年6月27日）第14', 'National Police Agency, Interpretation and Operation Standards, Section 14'),

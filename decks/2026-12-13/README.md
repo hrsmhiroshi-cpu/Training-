@@ -24,3 +24,9 @@
 
 - 用紙は配らない。スライドで1問ずつ出し（30秒）、指名して口頭で答えてもらう。各問題の直後のスライドが答えと根拠
 - 問題と答えは `build/p8.py` が正本（CSS は `build/deck8.css`）
+
+## PPTX（`pptx/`）
+
+- 第1〜7時限と確認テストの8本。Slides の公開版を、位置と配色をそのままに PowerPoint の図形・文字に置き換えたもの（文字は編集できる。ノートも入る）
+- 書体は日本語 Yu Gothic、英語 Calibri、数字 Arial Narrow（Slides の Zen Kaku Gothic New・Oswald の代わり）
+- 作り方：`node build/html2pptx.js <時限のフォルダ> <出力.pptx> assets/logo.png`（pptxgenjs と Playwright を使う）。Slides 側を直したら、控えのフォルダを更新してから作り直す

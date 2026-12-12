@@ -9,7 +9,7 @@ PAMPH = '警視庁パンフレット「テロを未然に防ぐ小さな勇気�
 d.section('表紙と、この時限で身につくこと')
 d.cover('第7時限 ｜ コーポレートセキュリティ D', 'Period 7 | Corporate Security D', '放置物・私物・不審物', 'Left Items and Suspicious Objects',
  '区別して、流れに沿って扱う', 'Tell Them Apart, and Handle Each One Step by Step',
- '16:50–17:40（50分）。第2時限の遺失物法の続き。特例施設占有者（遺失物法第17条）は扱わない。このあと 17:40–18:00 に確認テストと教育実施簿の記入。', sm=True)
+ '16:50–17:40（50分）。第2時限の遺失物法の続き。特例施設占有者（遺失物法第17条）は扱わない。このあと 17:40–18:00 に確認テスト。', sm=True)
 d.goals([
  ('遺失物・置き去り物／社員の私物／不審物を区別できる', 'Tell apart lost or left items, employees’ personal items, and suspicious objects.'),
  ('拾得物を受け取ってからの流れを言える', 'Explain the steps after you receive a found item.'),
@@ -17,7 +17,7 @@ d.goals([
 ], 'この時限で扱う要素 ／ Elements in this period',
  [('D', '放置物・私物・不審物（不審物を発見した場合の措置を含む）', 'Left items, personal items and suspicious objects (including what to do when you find one)'),
   ('第2時限', '遺失物法の条文を、現場の流れに当てはめる', 'Applying the Lost Property Act from Period 2 to the workplace')],
- '0–5分。施行規則第38条第3項の業務別教育「ニ 不審者・不審物を発見した場合の措置」に関わる内容。教育実施簿への記録は指導教育責任者が決める。')
+ '0–5分。施行規則第38条第3項の業務別教育「ニ 不審者・不審物を発見した場合の措置」に関わる内容。')
 d.section('区別と、遺失物の流れ')
 d.cards('p7-kinds', '3つを区別する', 'Three Kinds of Items', [
  {'num':'01','h':'遺失物・置き去り物','hen':'Lost and Left Items','items':[
@@ -85,8 +85,8 @@ d.summary([
  ('遺失物・置き去り物／社員の私物／不審物を区別する', 'Tell apart lost or left items, personal items and suspicious objects.'),
  ('遺失物は、受け取る → 記録 → 保管 → 引き継ぐ。名乗っただけで渡さない', 'Found items: receive, record, store, hand over. Do not give them out just because someone says they are theirs.'),
  ('不審物には触らない。三原則を守り、伝える事項をそろえて通報する', 'Do not touch suspicious objects. Follow the three rules, and give the police the key facts.'),
-], ('このあと','NEXT'), '確認テスト（17:40–18:00）と、教育実施簿の記入',
- 'Review test (17:40–18:00), then filling in the training record.',
+], ('このあと','NEXT'), '確認テスト（17:40–18:00）。第1〜7時限の要点を、口頭で確かめる',
+ 'Review test (17:40–18:00): check the key points of Periods 1–7 aloud.',
  '45–50分。このあと確認テスト。')
 d.sources([
  ('遺失物法　第2条、第4条、第13条、第14条、第34条、第35条', 'Lost Property Act'),
