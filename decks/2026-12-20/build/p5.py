@@ -4,18 +4,10 @@ from common import SOP_JA, DEC, DEC14, LOGO, out
 d = Deck(5, '05 第5時限 出入管理（12/20 現任教育）', '13:00–13:55',
  '第5時限｜業務別教育 イ 出入の管理の方法 / Period 5 | Job-Specific Training: Access Control',
  '出入管理', 'Access Control', LOGO)
-d.section('表紙と、この時限で身につくこと')
+d.section('表紙')
 d.cover('第5時限 ｜ 業務別教育 イ', 'Period 5 | Job-Specific Training, Item I', '出入管理', 'Access Control',
  '来訪者・業者・VIP', 'Visitors, Contractors and VIPs',
  '13:00–13:55（55分）。施行規則第38条第3項の表（法第2条第1項第1号の警備業務）の業務別教育 イ「警備業務対象施設における人又は車両等の出入の管理の方法に関すること」。この時限から業務別教育。')
-d.goals([
- ('受付で確認する事項を言える', 'Explain what to check at reception.'),
- ('名乗りだけで判断せず、身分証の確認などで出入管理を保てる', 'Keep access control by checking ID, not just accepting what people say.'),
- ('入館を断る場面での、権限の範囲を言える', 'Explain the limits of your powers when refusing entry.'),
- ('業者と VIP の来訪で注意することを言える', 'Explain what to watch for when contractors and VIPs visit.'),
-], 'この時限で扱う教育事項（施行規則第38条第3項の表）／ Training item in this period',
- [('イ', '警備業務対象施設における人又は車両等の出入の管理の方法', 'Methods of controlling people and vehicles entering and leaving the facility')],
- '0–4分。第1時限の法第15条（特別な権限はない）、第3時限の権限と限界を出入管理の場面で使う。来訪者名簿など情報資産としての扱いは第9時限でも扱う。車両の出入管理は現場ごとに違うため Site SOP で確認する。')
 d.section('出入管理の基本と、権限の範囲')
 d.rows('p5-basic', '出入管理の基本', 'Access Control Basics', [
  ('誰が、誰に、何の用で来たか。約束があるか', 'Who has come, to see whom, and why? Do they have an appointment?'),
@@ -23,15 +15,30 @@ d.rows('p5-basic', '出入管理の基本', 'Access Control Basics', [
  ('入館証を貸し出し、退館のときに返してもらう', 'Lend a visitor pass, and get it back when they leave.'),
  ('来訪者名簿は個人情報。他の来訪者に見せない', 'The visitor list is personal information. Do not let other visitors see it.'),
 ], DEC + '。施行規則 第38条第3項。個人情報保護法 第2条第1項',
- '4–13分。02は指導教育責任者の決定（身分証の確認などを徹底し、出入管理を保つ）。確認に使う書類や方法は現場ごとに違うため、Site SOP で確認する。',
+ '0–5分。02は指導教育責任者の決定（身分証の確認などを徹底し、出入管理を保つ）。確認に使う書類や方法は現場ごとに違うため、Site SOP で確認する。',
  sop=('確認の手順は、' + SOP_JA, 'For how to check, follow the contract and the Site SOP based on it.'))
+d.rows('p5-law', '出入管理の根拠と限界', 'The Basis and Limits of Access Control', [
+ ('出入管理は、施設の管理権者（依頼者）の管理権等の範囲内で、その補助者として行う', 'Access control is done within the property manager’s (client’s) rights, as their helper.'),
+ ('誰の入館を認めるかは、契約内容とそれに基づく Site SOP に沿って判断する', 'Who may enter is decided by the contract and the Site SOP based on it.'),
+ ('正当な理由なく建造物に侵入すること、退去を求められても退去しないことは、刑法第130条の罪', 'Entering a building without good reason, or not leaving when asked, is a crime (Penal Code Art. 130).'),
+ ('それでも警備員に特別な権限はない。力で排除せず、記録して上長と依頼者に報告する。危険があれば110番', 'Still, guards have no special powers. Do not remove people by force. Record and report. Call 110 if there is danger.'),
+], '警察庁「警備業法等の解釈運用基準について」第14 1。警備業法 第15条。刑法 第130条。' + DEC,
+ '5–10分。01・02：3つの問いの②「どの立場で動くのか（管理権者の補助者）」。03：第3時限で確認した刑法の罪。現行犯人に当たるか、逮捕するかの判断は第3時限の要件による。帰らない相手への対応は第10時限（De-escalation）。')
 d.rows('p5-bag', '手荷物の確認と、入館を断るとき', 'Bag Checks and Refusing Entry', [
  ('疑うべき具体的な理由なく、携帯品の提出や、盗んだ物でないことの証明を求めない', 'Do not ask people to show belongings or prove they stole nothing without a specific reason.'),
  ('入館を断るときも、力で止める権限はない。威圧せず、理由と相手の様子を記録して上長に報告する', 'Even when refusing entry, you have no power to stop people by force. Do not threaten. Record why and how they acted, and report it.'),
 ], '警備業法 第15条。警備業法等の解釈運用基準 第14 1・2',
- '13–20分。断ったあと相手が帰らないときの対応は第10時限（De-escalation）で扱う。解釈運用基準 第14 2は、法第15条違反の例として「デパートで買物中の客に対し、疑うべき具体的な理由がないにもかかわらず、携帯品の提出を求め、窃取したものでないことの証明を求めること」を挙げている。',
+ '10–15分。断ったあと相手が帰らないときの対応は第10時限（De-escalation）で扱う。解釈運用基準 第14 2は、法第15条違反の例として「デパートで買物中の客に対し、疑うべき具体的な理由がないにもかかわらず、携帯品の提出を求め、窃取したものでないことの証明を求めること」を挙げている。',
  law=('解釈運用基準 第14 1', '警備業務は、飽くまでも、私人のいわゆる管理権等の範囲内で行われるべきもの', 'Security work must be done only within the scope of a private party’s rights to manage its property.'),
  sop=('手荷物の確認と、入館を断る手順は、' + SOP_JA, 'For bag checks and refusing entry, follow the contract and the Site SOP based on it.'))
+d.rows('p5-info', '来訪者の情報を守る', 'Protecting Visitor Information', [
+ ('来訪者名簿・入館記録には、個人情報（氏名など特定の個人を識別できる情報）が含まれる', 'Visitor lists and entry records contain personal information, such as names.'),
+ ('名簿は他の来訪者に見えない位置に置く。記帳後は閉じる', 'Keep the list out of other visitors’ sight. Close it after each sign-in.'),
+ ('「◯◯さんはいますか」という問い合わせに、在席や予定を答えるかは Site SOP による', 'Whether to answer “Is … here?” follows the Site SOP.'),
+ ('相手が警察・社員・取引先を名乗っても、その場で答えず、依頼者の担当者に取り次ぐ', 'Even if the person says they are police, staff or a business partner, do not answer on the spot. Pass it to the client’s contact.'),
+], '個人情報の保護に関する法律 第2条第1項、第27条第1項。' + DEC,
+ '15–19分。第27条第1項：個人情報取扱事業者は、あらかじめ本人の同意を得ないで、個人データを第三者に提供してはならない（例外あり。第3時限）。例外に当たるかを警備員がその場で判断しない。04の取次ぎ先は Site SOP で確認する [要確認]。',
+ sop=('問い合わせへの対応と取次ぎ先は、' + SOP_JA, 'For inquiries and who to pass them to, follow the contract and the Site SOP based on it.'))
 d.cards('p5-vendor', '業者と VIP', 'Contractors and VIPs', [
  {'num':'01','h':'業者（清掃・設備点検・配送）','hen':'Contractors: Cleaning, Maintenance, Delivery','items':[
   ('作業の予定と作業者を確認する','Check the work schedule and who the workers are.'),
@@ -41,8 +48,16 @@ d.cards('p5-vendor', '業者と VIP', 'Contractors and VIPs', [
   ('来訪予定は秘密情報として扱う → 第9時限','Treat visit plans as confidential. → Period 9'),
   ('誰が案内し、どの動線を使うかは、事前に確認する','Check in advance who will guide them and which route they will use.')]},
 ], '契約内容とそれに基づく Site SOP',
- '20–28分。',
+ '19–23分。',
  sop=('業者と VIP の受け入れ手順は、' + SOP_JA, 'For receiving contractors and VIPs, follow the contract and the Site SOP based on it.'))
+d.rows('p5-vehicle-key', '自分の現場で確かめる：車両と鍵', 'Check at Your Own Site: Vehicles and Keys', [
+ ('教育事項 イは「人又は車両等の出入の管理の方法」。車両は、何で確かめて入れるか（予定表・入構証・車両番号など）', 'Item I covers people and vehicles. How do you check a vehicle before letting it in (schedule, pass, plate number)?'),
+ ('鍵の管理は、契約の概要の書面に書く事項の一つ（施行規則第33条第1号チ）', 'Key control is one of the items written in the contract summary (Ordinance Art. 33, No. 1, Chi).'),
+ ('どの鍵を、誰に、どの手続で貸し出し、返却をどう記録するか', 'Which keys, to whom, by what procedure? How do you record their return?'),
+ ('鍵が返らないとき・紛失したとき、誰に連絡するか', 'If a key is not returned or is lost, who do you contact?'),
+], '警備業法施行規則 第33条第1号チ、第38条第3項',
+ '23–28分。1問ずつ受講者に答えさせる。自分の現場の手順を言えない受講者は、上長と Site SOP で確認するよう伝える。',
+ sop=('車両の入構と鍵の管理は、' + SOP_JA, 'For vehicles and key control, follow the contract and the Site SOP based on it.'))
 d.section('TTX と DEBRIEF')
 d.ttx('「私の客だ」と「警察です」', '“They’re My Guests” and “Police”',
  '18時半、受付は一人。役員Gが来訪者2人を連れて来て「私の客だ。記帳も入館証もいらない」と言い、ゲートへ向かう。Site SOP では全員が記帳し入館証を付ける。同じとき、私服の男性が「警察です。社員Fさんがいるか教えてください。上に通して」と言い、手帳のような物を一瞬見せた。',
@@ -81,9 +96,10 @@ d.summary([
  '50–55分。休憩 13:55–14:00。')
 d.sources([
  ('警備業法　第15条', 'Security Business Act'),
- ('警備業法施行規則　第38条第3項', 'Ordinance for Enforcement of the Security Business Act'),
+ ('警備業法施行規則　第33条第1号チ、第38条第3項', 'Ordinance for Enforcement of the Security Business Act'),
+ ('刑法　第130条', 'Penal Code'),
  ('警察庁「警備業法等の解釈運用基準について」（2024年6月27日）第14 1・2', 'National Police Agency, Interpretation and Application Standards (June 27, 2024)'),
- ('個人情報の保護に関する法律　第2条第1項', 'Act on the Protection of Personal Information'),
+ ('個人情報の保護に関する法律　第2条第1項、第27条第1項', 'Act on the Protection of Personal Information'),
  (DEC + '：身分証の確認などを徹底し、出入管理を保つ。判断の順序', 'Decision by the Chief Training Instructor (December 12, 2026)'),
  ('TTX：架空シナリオ（実在の事案ではない）', 'TTX: fictional scenario'),
 ])
