@@ -67,6 +67,10 @@
 | 総務省消防庁_地震_post17 | https://www.fdma.go.jp/publication/database/jishin2jishin/post17.html | Day 3 第7限 |
 | 警視庁_警備に伴うお願い_security（HTMLのみ。2025-08-20更新） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/security.html | 2026-12-13 第7時限（不審者・不審物の例、110番通報） |
 | 警視庁_partnership2.pdf（パンフレット「テロを未然に防ぐ小さな勇気」） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/antep_mpd.files/partnership2.pdf | 2026-12-13 第7時限（通報時に伝える事項、不審物発見時の三原則。13〜15頁） |
+| 警視庁_こんなときこそ110番（HTMLのみ。2026-01-01更新） | https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/110/110_110.html | 2026-12-20 第3時限（110番の対象）・第4時限（110番で伝える事項） |
+| 東京消防庁_119番通報の仕組み（HTMLのみ） | https://www.tfd.metro.tokyo.lg.jp/lfe/119/119.html | 2026-12-20 第4時限（119番の伝え方、英語担当者の配置） |
+| 東京消防庁_119番通報のしかた_contents04_1（HTMLのみ） | https://www.tfd.metro.tokyo.lg.jp/learning/contents/report/contents04_1.html | 2026-12-20 第4時限（参考） |
+| 総務省消防庁_119番の正しいかけ方（HTMLのみ） | https://www.fdma.go.jp/publication/materials/post11.html | 2026-12-20 第4時限 |
 
 > 屋内消火栓（https://shobotenken.com/news/2770）は、2026-12-12 時点でサイトがエラー（502）を返し取得できなかった。下の提供資料のPDFを使う。
 
