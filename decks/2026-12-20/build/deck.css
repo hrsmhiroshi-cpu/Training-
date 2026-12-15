@@ -110,3 +110,16 @@ section { counter-increment: page; box-sizing: border-box; padding: 128px 128px 
 .dc.tight .cards { margin-top: 26px; }
 .dc.tight .card { padding: 24px 32px; }
 .dc .scope-k { white-space: nowrap; width: 84px; }
+.dc .qk { margin-top: 48px; font-size: 28px; font-weight: 700; color: #0B7A68; }
+.dc .bigq { margin-top: 20px; display: flex; flex-direction: column; gap: 20px; width: 1300px; }
+.dc .bigq .ja { font-size: 48px; font-weight: 700; color: #093259; line-height: 1.45; }
+.dc .bigq .en { font-size: 32px; line-height: 1.35; }
+.dc .think { margin-top: 56px; display: flex; gap: 28px; align-items: center; background: #E9EEF2; border-left: 10px solid #12B198; padding: 20px 32px; width: 1300px; box-sizing: border-box; }
+.dc .think-k { font-size: 28px; font-weight: 700; color: #093259; white-space: nowrap; }
+.dc .aq { margin-top: 16px; width: 1300px; display: flex; flex-direction: column; gap: 2px; }
+.dc .aq .ja { font-size: 28px; color: #4F5D6B; }
+.dc .aq .en { font-size: 24px; }
+.dc .ans { margin-top: 36px; display: flex; flex-direction: column; gap: 26px; width: 1220px; }
+.dc .ans .item { border-left: 8px solid #12B198; padding-left: 28px; gap: 4px; }
+.dc .ans .ja { font-size: 36px; font-weight: 700; color: #093259; line-height: 1.45; }
+.dc .ans .en { font-size: 28px; line-height: 1.35; }
