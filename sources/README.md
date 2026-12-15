@@ -52,21 +52,21 @@
 
 | ファイル | URL | 使っている教材 |
 |---|---|---|
-| 厚労省委託_カスタマーハラスメント対策研修_令和7年度.pdf（32頁。令和7年度厚生労働省委託事業） | https://www.no-harassment.mhlw.go.jp/assets/pdf/kensyu_2026/3_custmer_hara.pdf | 2026-12-13 第6時限 De-escalation（対応方針・対応例 10〜12頁） |
-| 厚労省委託_スーパーマーケット業界におけるカスハラ対策_令和6年度.pdf（27頁。令和6年度厚生労働省委託事業） | https://www.no-harassment.mhlw.go.jp/assets/pdf/cusuhara/cusuhara_kensyuu.pdf | 2026-12-13 第6時限（不退去・居座りへの対応例、警備員等と複数名で対応。14頁） |
+| 厚労省委託_カスタマーハラスメント対策研修_令和7年度.pdf（32頁。令和7年度厚生労働省委託事業） | https://www.no-harassment.mhlw.go.jp/assets/pdf/kensyu_2026/3_custmer_hara.pdf | 2026-12-13 第6時限 De-escalation（対応方針・対応例 10〜12頁）、2026-12-20 第10時限（定義 6頁、類型と刑法 8〜13頁、記録 16頁） |
+| 厚労省委託_スーパーマーケット業界におけるカスハラ対策_令和6年度.pdf（27頁。令和6年度厚生労働省委託事業） | https://www.no-harassment.mhlw.go.jp/assets/pdf/cusuhara/cusuhara_kensyuu.pdf | 2026-12-13 第6時限（不退去・居座りへの対応例、警備員等と複数名で対応。14頁）、2026-12-20 第10時限（12〜15頁）・第11時限 |
 | 厚労省_カスハラ対策企業マニュアル令和8年度改訂版_概要_20260910.pdf（関係省庁連携会議 第5回 資料2） | https://www.mhlw.go.jp/content/11200000/001749736.pdf | 参考（マニュアル本体は未取得。労働施策総合推進法の改正により2026-10-01から事業主の措置が義務化） |
 
 ## Webページ（`web/`）— 教材のQRコード・参照先。取得時点のページをHTMLとPDFで保存
 
 | ファイル | URL | 使っている教材 |
 |---|---|---|
-| 防災ナビ_消火器の種類と設置基準 | https://bosai-navit.hatsuta.co.jp/issues/fire-extinguisher-type/ | 14限、Day 3 第6限 |
+| 防災ナビ_消火器の種類と設置基準 | https://bosai-navit.hatsuta.co.jp/issues/fire-extinguisher-type/ | 14限、Day 3 第6限、2026-12-20 第8時限（提供資料のPDF） |
 | 東京消防庁_減災_contents02_1 | https://www.tfd.metro.tokyo.lg.jp/learning/contents/gensai/contents02_1.html | Day 3 第6限（消火器の使い方） |
-| 東京消防庁_自衛消防_step-31 | https://www.tfd.metro.tokyo.lg.jp/learning/contents/jiei/chapter/step-31.html | Day 3 第6限（避難誘導） |
-| 気象庁_地震発生時の行動 | https://www.jma.go.jp/jma/kishou/know/jishin/jishin_bosai/index.html | Day 3 第7限 |
+| 東京消防庁_自衛消防_step-31 | https://www.tfd.metro.tokyo.lg.jp/learning/contents/jiei/chapter/step-31.html | Day 3 第6限（避難誘導）、2026-12-20 第8時限（地区隊・本部隊）・第11時限 |
+| 気象庁_地震発生時の行動 | https://www.jma.go.jp/jma/kishou/know/jishin/jishin_bosai/index.html | Day 3 第7限、2026-12-20 第8時限（地震） |
 | 総務省消防庁_地震_post17 | https://www.fdma.go.jp/publication/database/jishin2jishin/post17.html | Day 3 第7限 |
-| 警視庁_警備に伴うお願い_security（HTMLのみ。2025-08-20更新） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/security.html | 2026-12-13 第7時限（不審者・不審物の例、110番通報） |
-| 警視庁_partnership2.pdf（パンフレット「テロを未然に防ぐ小さな勇気」） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/antep_mpd.files/partnership2.pdf | 2026-12-13 第7時限（通報時に伝える事項、不審物発見時の三原則。13〜15頁） |
+| 警視庁_警備に伴うお願い_security（HTMLのみ。2025-08-20更新） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/security.html | 2026-12-13 第7時限（不審者・不審物の例、110番通報）、2026-12-20 第6・7時限 |
+| 警視庁_partnership2.pdf（パンフレット「テロを未然に防ぐ小さな勇気」） | https://www.keishicho.metro.tokyo.lg.jp/kurashi/heion/antep_mpd.files/partnership2.pdf | 2026-12-13 第7時限（通報時に伝える事項、不審物発見時の三原則。13〜15頁）、2026-12-20 第7時限・第11時限 |
 | 警視庁_こんなときこそ110番（HTMLのみ。2026-01-01更新） | https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/110/110_110.html | 2026-12-20 第3時限（110番の対象）・第4時限（110番で伝える事項） |
 | 東京消防庁_119番通報の仕組み（HTMLのみ） | https://www.tfd.metro.tokyo.lg.jp/lfe/119/119.html | 2026-12-20 第4時限（119番の伝え方、英語担当者の配置） |
 | 東京消防庁_119番通報のしかた_contents04_1（HTMLのみ） | https://www.tfd.metro.tokyo.lg.jp/learning/contents/report/contents04_1.html | 2026-12-20 第4時限（参考） |
@@ -79,7 +79,7 @@
 | ファイル | 由来 |
 |---|---|
 | 防災ナビ_消火器の種類と設置基準（HRSM提供_2026-08-13）.pdf | Drive `消火器、消火栓/_.pdf`（13頁） |
-| 全国消防点検com_屋内消火栓とは（HRSM提供_2026-08-13）.pdf | Drive `消火器、消火栓/_2.pdf`（12頁） |
+| 全国消防点検com_屋内消火栓とは（HRSM提供_2026-08-13）.pdf | Drive `消火器、消火栓/_2.pdf`（12頁）。2026-12-20 第8時限 |
 
 ### 紛失したまま見つかっていないもの
 - 現任講習 4限「巡回」の最終版PDF（2026-08-13 に提供。`03_4限_巡回` のレイアウト基準にした）
