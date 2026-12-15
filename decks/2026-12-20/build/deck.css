@@ -43,6 +43,7 @@ section { counter-increment: page; box-sizing: border-box; padding: 128px 128px 
 .dc .eyebrow { font-size: 28px; font-weight: 700; color: #0B7A68; line-height: 1.4; }
 .dc .eyebrow-en { font-size: 24px; color: #4F5D6B; line-height: 1.4; }
 .dc .cv-t { font-size: 96px; font-weight: 700; color: #093259; line-height: 1.15; margin-top: 36px; }
+.dc .cv-t.sm { font-size: 80px; }
 .dc .cv-t2 { font-family: 'Oswald', Arial, sans-serif; font-size: 64px; font-weight: 500; color: #0D8A76; line-height: 1.2; margin-top: 8px; }
 .dc .cv-sub { font-size: 40px; font-weight: 700; color: #1E2A36; line-height: 1.3; margin-top: 36px; }
 .dc .cv-en { font-size: 30px; color: #4F5D6B; line-height: 1.3; margin-top: 8px; }
